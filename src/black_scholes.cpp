@@ -40,7 +40,6 @@ Greeks bsGreeks(const Option& o) {
 
     Greeks g;
 
-    // same for calls and puts
     g.gamma = divDisc * normPdf(d1) / (o.S * o.sigma * sqrtT);
     g.vega = S * normPdf(d1) * sqrtT;
 

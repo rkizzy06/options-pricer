@@ -24,7 +24,6 @@ void checkClose(double a, double b, double tol, const string& name) {
     check(fabs(a - b) <= tol, name + " " + to_string(a) + " vs " + to_string(b));
 }
 
-// a spread of ITM/OTM, short/long dated, low/high vol
 vector<Option> makeOptions() {
     vector<Option> v;
     for (bool call : {true, false})

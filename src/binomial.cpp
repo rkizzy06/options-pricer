@@ -42,7 +42,6 @@ static Tree buildTree(const Option& o, bool american, int n) {
     tree.u = u;
     tree.dt = dt;
 
-    // walk back to today
     for (int i = n - 1; i >= 0; i--) {
         // V still holds step i+1 at this point
         if (i == 1) {
